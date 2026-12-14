@@ -1,0 +1,46 @@
+{
+  "J1-AC.csv": {
+    "rows": 11,
+    "sha256": "9f1ff12351b4032b5e87e9e5fa8fdbc84537550b3b837aa662e0819bd76225ea"
+  },
+  "sim/A.csv": {
+    "rows": 1,
+    "sha256": "51947079e8ee1fd2d94103e5b741078f8936e2331d1467e727a0089a878c8915"
+  },
+  "sim/AA.csv": {
+    "rows": 1,
+    "sha256": "169ba07708b9a301af883f712e5a7c3b24edfd5283a5a4c08befcab57c2bee2c"
+  },
+  "sim/B.csv": {
+    "rows": 1,
+    "sha256": "54b7431e0b3cfa71f3723eac89bf11675ecd0f18a62b78fcfab8154573d91f8e"
+  },
+  "sim/C.csv": {
+    "rows": 1,
+    "sha256": "f101daaf74af79bf802fa75b9dd648e1bd3ca510239adf4508440784557b44a6"
+  },
+  "sim/CC.csv": {
+    "rows": 2,
+    "sha256": "51a69eb6ecc78c9038df9fc362b8bfc425bb6a77f374711bf1bcf1a2def3bc84"
+  },
+  "sim/ERR.csv": {
+    "rows": 1,
+    "sha256": "516f70c1c2b3dd6fb24ee4cab0d31fee2891c8065885ebcbfd2ad4496dafed4b"
+  },
+  "sim/MIX.csv": {
+    "rows": 2,
+    "sha256": "8ed428eabb8811e0fb632ba27d7b4884dd57e42f3cc871942ae75d740f335d7d"
+  },
+  "sim/ONE.csv": {
+    "rows": 1,
+    "sha256": "51947079e8ee1fd2d94103e5b741078f8936e2331d1467e727a0089a878c8915"
+  },
+  "sim/RET.csv": {
+    "rows": 2,
+    "sha256": "c0c16f1604fe4528b2804987254fe3f75ffb11ee6959f6b2d63b8b37a66c23db"
+  },
+  "sim/XX.csv": {
+    "rows": 2,
+    "sha256": "c1686c70e33392093846b12ec2d7ea7ed13c1fd3d84cec2ac7ab879c03b2b4ec"
+  }
+}

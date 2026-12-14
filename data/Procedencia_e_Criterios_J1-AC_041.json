@@ -1,0 +1,308 @@
+{
+  "schema": "AICI-EXC-1",
+  "version": "EX1",
+  "status": "curadoria técnica candidata por IA, anterior à revisão humana. Não é rotulagem de adequação.",
+  "source": "Jobicy",
+  "attribution": "https://jobicy.com/",
+  "api_version": "2.4.1",
+  "captured_at": "2026-12-13T17:54:03Z",
+  "origin": "Jobicy Jobs API · projeção acadêmica J1-AC de 13/12/2026 · data/J1-AC.csv",
+  "original_query_for_provenance_only": "https://jobicy.com/api/jobs?count=50&geo=brazil&order=newest&tag=AI%2CIA%2CLLM%2Cmachine%20learning%2Cartificial%20intelligence%2Cintelig%C3%AAncia%20artificial%2Cgenai%2Cagentic%2Cagentes%2Cautoma%C3%A7%C3%A3o%2Cautomation%2CSAP%2CJoule%2CMLOps",
+  "conditions_verified_in_P2": "2026-12-13",
+  "rights": [
+    "https://jobicy.com/terms-and-conditions",
+    "https://jobicy.com/jobs-rss-feed",
+    "https://github.com/Jobicy/remote-jobs-api"
+  ],
+  "scope": "Recorte estático de pesquisa. Os onze anúncios são históricos e estão indisponíveis para candidatura neste projeto. Links originais da Jobicy preservados para atribuição. Não há listagem ativa.",
+  "coverage": "11 seleções intencionais de 50 itens de página truncada, filtro Brazil, atraso documentado de 3h. Não representa a população.",
+  "transform": "P2 removeu HTML, decodificou entidades e colapsou espaços da descrição. Excertos contíguos separados por […] . Demais campos preservados. Extração byte a byte do bloco CSV UTF-8, aspas, LF final.",
+  "artifact": {
+    "file": "J1-AC.csv",
+    "sha256": "9f1ff12351b4032b5e87e9e5fa8fdbc84537550b3b837aa662e0819bd76225ea",
+    "bytes": 3563,
+    "rows": 11,
+    "kind": "HISTORICAL_PROJECTION"
+  },
+  "supplement": {
+    "id": "161528",
+    "kind": "P2_SUPPLEMENT_NOT_IN_CSV",
+    "origin_section": "Amostra reproduzível · J1-AC, parágrafo após a tabela",
+    "salaryMin": 5,
+    "salaryMax": 5,
+    "salaryCurrency": "USD",
+    "salaryPeriod": "hourly"
+  },
+  "entries": [
+    {
+      "id": "161688",
+      "link": "https://jobicy.com/jobs/161688-senior-accountant-10",
+      "evidence_sha256": "f6c011e9dd25918bc938747e66e612308636dfb6fe68875d00eb0d4bc3d1e9ec",
+      "segments": [
+        {
+          "position": 1,
+          "quote": "This role is open to candidates based in North America.",
+          "kind": "sinal",
+          "concept": "territorio_norte_america_nao_exclusivo"
+        },
+        {
+          "position": 2,
+          "quote": "5+ years of progressive accounting experience",
+          "kind": "material",
+          "concept": "contabilidade_5_anos"
+        }
+      ]
+    },
+    {
+      "id": "161669",
+      "link": "https://jobicy.com/jobs/161669-engineering-manager-mlops-analytics-2",
+      "evidence_sha256": "e04b8a237ace2519a35c6f851a4449130418cc68bee08cbbddee7f6a6f9a849d",
+      "segments": [
+        {
+          "position": 1,
+          "quote": "Professional python development experience",
+          "kind": "material",
+          "concept": "python_profissional"
+        },
+        {
+          "position": 2,
+          "quote": "MLFlow, and Feast",
+          "kind": "contexto",
+          "concept": "mlflow_feast"
+        },
+        {
+          "position": 3,
+          "quote": "global travel for 2 to 4 weeks per year",
+          "kind": "material",
+          "concept": "viagem_global_2_4_semanas"
+        }
+      ]
+    },
+    {
+      "id": "161620",
+      "link": "https://jobicy.com/jobs/161620-jd-edwards-data-erp-consultant",
+      "evidence_sha256": "555966962c0973bce823c8d8f56d6ffe6dd261d7e680bb297cdd402eb729046c",
+      "segments": [
+        {
+          "position": 1,
+          "quote": "5+ years of hands-on JD Edwards experience",
+          "kind": "material",
+          "concept": "jd_edwards_pratica_5_anos"
+        },
+        {
+          "position": 2,
+          "quote": "Able to work full-time during US business hours.",
+          "kind": "material",
+          "concept": "horario_comercial_eua"
+        },
+        {
+          "position": 3,
+          "quote": "This role is specifically for LATAM Region only.",
+          "kind": "obrigatorio",
+          "concept": "residencia_latam"
+        }
+      ]
+    },
+    {
+      "id": "161528",
+      "link": "https://jobicy.com/jobs/161528-andromeda-delta-audio-transcription-rater-v2-portuguese-brazil",
+      "evidence_sha256": "eedd3cce42c18631d7147bdad6c245f7543cb60b5985a3a887af226afe279450",
+      "segments": [
+        {
+          "position": 1,
+          "quote": "Brazil cultural expertise in Portuguese",
+          "kind": "material",
+          "concept": "portugues_cultura_brasil"
+        },
+        {
+          "position": 2,
+          "quote": "Rate: USD 5.20/hour",
+          "kind": "fato",
+          "concept": "tarifa_usd_hora_5.20"
+        },
+        {
+          "position": 3,
+          "quote": "Estimated Hours: 15-20 hours/week",
+          "kind": "fato",
+          "concept": "horas_semanais_15_20"
+        }
+      ]
+    },
+    {
+      "id": "155143",
+      "link": "https://jobicy.com/jobs/155143-marketing-technology-engineer-2",
+      "evidence_sha256": "d7ea06299187356264dc476d746815ee65cdb417b71cdd596dcf2d8824906934",
+      "segments": [
+        {
+          "position": 1,
+          "quote": "building the agents and automations",
+          "kind": "atividade",
+          "concept": "construir_agentes"
+        },
+        {
+          "position": 2,
+          "quote": "Prior marketing or marketing operations experience — required, not preferred.",
+          "kind": "obrigatorio",
+          "concept": "experiencia_marketing_ou_operacoes_marketing"
+        }
+      ]
+    },
+    {
+      "id": "168602",
+      "link": "https://jobicy.com/jobs/168602-junior-back-end-engineer-management-solutions-brazil",
+      "evidence_sha256": "e424ad07891c8fc5fed68b25ce83ed8e84aca3f2c24ba0261fcd2d4d69f65c64",
+      "segments": [
+        {
+          "position": 1,
+          "quote": "1–2 years of professional software development experience.",
+          "kind": "material",
+          "concept": "desenvolvimento_profissional_1_2_anos"
+        },
+        {
+          "position": 2,
+          "quote": "Familiarity with AI-assisted development tools such as Claude and Codex.",
+          "kind": "contexto",
+          "concept": "familiaridade_assistentes"
+        }
+      ]
+    },
+    {
+      "id": "168584",
+      "link": "https://jobicy.com/jobs/168584-customer-success-systems-revenue-ops",
+      "evidence_sha256": "6a8f5032d47d98017e99eadecd5842f073a88f5f79157a51ff15638c0c095a65",
+      "segments": [
+        {
+          "position": 1,
+          "quote": "design, build, and run the layer of AI agents",
+          "kind": "atividade",
+          "concept": "projetar_operar_agentes"
+        },
+        {
+          "position": 2,
+          "quote": "Agents or AI-powered workflows you have shipped that real teams use",
+          "kind": "material",
+          "concept": "fluxos_ia_usados_por_equipes"
+        },
+        {
+          "position": 3,
+          "quote": "Strong SQL and data modeling in BigQuery or a similar warehouse.",
+          "kind": "material",
+          "concept": "sql_forte_modelagem_warehouse"
+        }
+      ]
+    },
+    {
+      "id": "152859",
+      "link": "https://jobicy.com/jobs/152859-senior-data-analyst",
+      "evidence_sha256": "a1c1264244f2b1461f26eb6540b6d420356a5080f93763cb106457b63b11dff6",
+      "segments": [
+        {
+          "position": 1,
+          "quote": "You write sophisticated SQL",
+          "kind": "material",
+          "concept": "sql_avancado"
+        },
+        {
+          "position": 2,
+          "quote": "make AI-generated analyses more accurate",
+          "kind": "atividade",
+          "concept": "revisar_analises_ia"
+        },
+        {
+          "position": 3,
+          "quote": "Work from anywhere in the Americas.",
+          "kind": "sinal",
+          "concept": "americas"
+        }
+      ]
+    },
+    {
+      "id": "168527",
+      "link": "https://jobicy.com/jobs/168527-senior-software-engineer-internal-tools-ai-automation",
+      "evidence_sha256": "bb35481d53e832c4fc72102398ebed32ec08a9f505cf16f78d953e91dcbc916a",
+      "segments": [
+        {
+          "position": 1,
+          "quote": "build agentic solutions on current frontier models",
+          "kind": "atividade",
+          "concept": "construir_solucoes_agentes"
+        },
+        {
+          "position": 2,
+          "quote": "No travel, no onsite, and no on-call.",
+          "kind": "sinal",
+          "concept": "sem_presenca"
+        },
+        {
+          "position": 3,
+          "quote": "Strong software engineering in Python or TypeScript.",
+          "kind": "material",
+          "concept": "engenharia_python_ou_typescript"
+        },
+        {
+          "position": 4,
+          "quote": "You ship production code",
+          "kind": "material",
+          "concept": "entrega_producao"
+        },
+        {
+          "position": 5,
+          "quote": "in-person R&D work weeks, typically 1–2 times per quarter",
+          "kind": "sinal",
+          "concept": "encontros_presenciais"
+        },
+        {
+          "position": 6,
+          "quote": "8:00am to 5:00pm PST",
+          "kind": "sinal",
+          "concept": "janela_pst"
+        },
+        {
+          "position": 7,
+          "quote": "8:00am to 5:00pm CT",
+          "kind": "sinal",
+          "concept": "janela_ct"
+        }
+      ]
+    },
+    {
+      "id": "168503",
+      "link": "https://jobicy.com/jobs/168503-legal-operations-specialist",
+      "evidence_sha256": "562e8e113f833e3d435983120a5637038c0dbf8c9ffb461c6e5833dcfcd8a544",
+      "segments": [
+        {
+          "position": 1,
+          "quote": "Design workflows, prompts, and agents",
+          "kind": "atividade",
+          "concept": "desenhar_agentes"
+        },
+        {
+          "position": 2,
+          "quote": "4+ years of experience in an in-house legal support",
+          "kind": "material",
+          "concept": "juridico_interno_4_anos"
+        }
+      ]
+    },
+    {
+      "id": "168421",
+      "link": "https://jobicy.com/jobs/168421-mid-level-devops-engineer-remote-brazil-2",
+      "evidence_sha256": "c762d053ae923eeceaaf82867f54e559db672450cdc2222073c80a20e9bb1829",
+      "segments": [
+        {
+          "position": 1,
+          "quote": "3+ years experience managing and demonstrating competency with AWS infrastructure",
+          "kind": "material",
+          "concept": "infra_aws_3_anos"
+        },
+        {
+          "position": 2,
+          "quote": "EXCLUSIVELY FOR CURRENT BRAZILIAN RESIDENTS.",
+          "kind": "obrigatorio",
+          "concept": "residencia_brasil"
+        }
+      ]
+    }
+  ],
+  "conditions_rechecked": "2026-12-14"
+}

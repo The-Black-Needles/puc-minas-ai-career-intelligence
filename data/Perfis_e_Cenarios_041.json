@@ -1,0 +1,187 @@
+{
+  "version": "PERFIS-CENARIOS-041.1",
+  "class": "SYNTHETIC",
+  "origins": [
+    "Plano 041-P1 §2, personagens e enunciados de V01–V08. Restrição comum de B explicitada em seu próprio registro",
+    "Recorte acadêmico P2, versão 2, T1–F3 e C01–C08"
+  ],
+  "demonstration": {
+    "version": 2,
+    "facts": {
+      "T1": "Integração técnica. Criou em laboratório uma API de reservas de biblioteca em Python, com SQL, testes e chamadas REST.",
+      "T2": "No mesmo laboratório, construiu um agente que escolhe uma ferramenta e consulta disponibilidade. Nunca operou agentes em produção. Não usou plataforma RPA.",
+      "T3": "Reside no Brasil, exige trabalho remoto, lê inglês B2 e declara não atingir C1.",
+      "F1": "Processos empresariais. Mapeou aprovações e recebimentos em um ERP fictício de cooperativa, organizou cadastros e executou testes de aceite de compras.",
+      "F2": "Em oficina simulada, usou um assistente de IA para propor categorias de material e conferiu cada resultado. Nunca construiu agentes. Não há informação sobre SAP, Joule ou programação.",
+      "F3": "Reside no Brasil e aceita trabalho remoto ou híbrido na cidade fictícia do cenário. Idioma e disponibilidade horária não informados."
+    },
+    "conditions": "T e F não exigem faixa para triagem. Sem pressupor modalidade em J1-AC. A cidade híbrida aceita por F só existe na simulação."
+  },
+  "historical": {
+    "version": 1,
+    "A": "Reside no Brasil, só aceita remoto integral a partir do Brasil. Três anos profissionais de SQL e Python. Opera Prefect em trabalho remunerado há dois anos. Sem experiência profissional com Airflow e sem alemão. Inglês B2. Disponível das 12h às 20h UTC. Salário omitido é aceitável para triagem, devendo ser informado como lacuna.",
+    "B": "Reside no Brasil e só aceita remoto integral a partir do Brasil. Experiência profissional em operações. SQL e Python em cursos, Airflow no laboratório acadêmico, zero ano profissional de orquestração e de engenharia de dados. Inglês B2. Alemão e disponibilidade horária não informados. Exige conhecer a faixa antes de priorizar."
+  },
+  "defaults": {
+    "V": "Remoto do Brasil, demais condições satisfeitas, remuneração comparável suficiente, salvo exceção textual. Requisitos exaustivos salvo indicação de incompletude.",
+    "C": "Remoto do Brasil, sem outras barreiras, exceto texto explícito. Salário ausente não elimina.",
+    "scope": "Cada cenário se aplica apenas aos perfis declarados. Nunca herdar estes padrões no histórico real."
+  },
+  "cases": [
+    {
+      "id": "V01",
+      "text": "“Remote, US residents only. SQL required.”",
+      "profiles": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "id": "V02",
+      "text": "Campo Anywhere, texto “Open to candidates based in North America”. Demais condições ausentes.",
+      "profiles": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "id": "V03",
+      "text": "“Conhecimento de SQL, inclusive acadêmico.” Sem salário publicado.",
+      "profiles": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "id": "V04",
+      "text": "“Ao menos dois anos profissionais com Python. Rust desejável.”",
+      "profiles": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "id": "V05",
+      "text": "“Experiência profissional em orquestração, por exemplo Airflow ou equivalente.”",
+      "profiles": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "id": "V06",
+      "text": "“Prática de Airflow obrigatória, laboratório aceito.”",
+      "profiles": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "id": "V07",
+      "text": "“Quatro horas de sobreposição com 14h–19h UTC, inglês B2.”",
+      "profiles": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "id": "V08",
+      "text": "“Alemão C1 obrigatório. Análise de dados é diferencial.”",
+      "profiles": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "id": "C01",
+      "text": "Mapear compras e conduzir aceite em ERP. Desenvolvimento de IA é desejável.",
+      "profiles": [
+        "F"
+      ]
+    },
+    {
+      "id": "C02",
+      "text": "É obrigatório construir agentes capazes de selecionar ferramentas.",
+      "profiles": [
+        "F"
+      ]
+    },
+    {
+      "id": "C03",
+      "text": "Operar agentes em produção por 12 meses é obrigatório.",
+      "profiles": [
+        "T"
+      ]
+    },
+    {
+      "id": "C04",
+      "text": "Criar agente com ferramenta REST em Python. Aceitam-se projetos didáticos.",
+      "profiles": [
+        "T"
+      ]
+    },
+    {
+      "id": "C05",
+      "text": "Homologar integração de pedidos no SAP MM. Prática em SAP MM obrigatória.",
+      "profiles": [
+        "F"
+      ]
+    },
+    {
+      "id": "C06",
+      "text": "Remote. Residents of Canada only. REST APIs.",
+      "profiles": [
+        "T"
+      ]
+    },
+    {
+      "id": "C07",
+      "text": "Conduzir reuniões de compras em inglês C1, obrigatório.",
+      "profiles": [
+        "F"
+      ]
+    },
+    {
+      "id": "C08",
+      "text": "Classificar materiais com assistente de IA e aprovar manualmente. Aceita-se prática em oficina, sem código.",
+      "profiles": [
+        "F"
+      ]
+    }
+  ],
+  "incremental": {
+    "schema": "SIM1",
+    "namespace": "SIM",
+    "positions": [
+      {
+        "seq": 1,
+        "key": "S1",
+        "title": "Integração",
+        "body": "Criar agente com ferramenta. Aceita-se laboratório. Remoto no Brasil."
+      },
+      {
+        "seq": 2,
+        "key": "S1",
+        "title": "Integração",
+        "body": "Operar agente em produção por 12 meses é obrigatório. Remoto no Brasil."
+      },
+      {
+        "seq": 2,
+        "key": "S2",
+        "title": "Integração",
+        "body": "Testar compras em ERP. Aceita-se oficina. Remoto no Brasil."
+      },
+      {
+        "seq": 3,
+        "key": "S1",
+        "same_payload_as": "1/S1"
+      },
+      {
+        "seq": 3,
+        "key": "S2",
+        "same_payload_as": "2/S2"
+      }
+    ],
+    "mode": "Materializar cópias de teste no 042 antes de ingerir, com URLs https://example.invalid/S1 e /S2, pubDate 2026-12-01T00:00:00Z, jobGeo Brazil e jobLevel Any. Usar body como evidence. Nunca acessar estes links."
+  }
+}

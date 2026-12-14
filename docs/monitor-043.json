@@ -1,0 +1,69 @@
+{
+  "origem": "Extrato de homologação 043 · 14/12/2026 · histórico, não reproduzido pelo ambiente novo",
+  "tree": "5369d54b0d4188a6c058f75dea68a54b4ac5a1f4",
+  "previsto_em_sao_paulo": "2026-12-14T12:10:00-03:00",
+  "prefect": {
+    "run": "01a27516-658e-767b-82ea-09a5ddb15880",
+    "deployment": "554f69db-802b-4d43-9310-b492cf432ca9",
+    "expected": "2026-12-14T15:10:00+00:00",
+    "auto": true,
+    "start": "2026-12-14T15:09:59.825309+00:00",
+    "end": "2026-12-14T15:09:59.946974+00:00",
+    "state": "Completed",
+    "events": [
+      [
+        "Scheduled",
+        "2026-12-14T15:05:31.790947+00:00"
+      ],
+      [
+        "Pending",
+        "2026-12-14T15:09:54.947329+00:00"
+      ],
+      [
+        "Submitting",
+        "2026-12-14T15:09:55.010461+00:00"
+      ],
+      [
+        "Running",
+        "2026-12-14T15:09:59.825309+00:00"
+      ],
+      [
+        "Completed",
+        "2026-12-14T15:09:59.946974+00:00"
+      ]
+    ]
+  },
+  "monitor": {
+    "auto": true,
+    "deployment": "554f69db-802b-4d43-9310-b492cf432ca9",
+    "end": "2026-12-14 15:09:59.946974+00:00",
+    "event": "monitor_complete",
+    "expected": "2026-12-14 15:10:00+00:00",
+    "id": "01a27516-658e-767b-82ea-09a5ddb15880",
+    "monitor": "043",
+    "start": "2026-12-14 15:09:59.825309+00:00",
+    "state": "Completed"
+  },
+  "codigo_saida": 0,
+  "aplicacao": {
+    "uuid": "01a27516-658e-767b-82ea-09a5ddb15880",
+    "series": "HIST",
+    "step": 1,
+    "status": "REPLAY",
+    "snapshot": 1,
+    "context": {
+      "cwd": "/opt/aici",
+      "code": "042",
+      "fault": "none",
+      "trigger": "AUTO",
+      "deployment": "554f69db-802b-4d43-9310-b492cf432ca9"
+    },
+    "new": 0
+  },
+  "pausa": {
+    "active": [],
+    "deployment": "554f69db-802b-4d43-9310-b492cf432ca9",
+    "future": [],
+    "paused": true
+  }
+}
